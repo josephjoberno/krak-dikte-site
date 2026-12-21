@@ -94,7 +94,6 @@
   .dl.main small { color: #14402a; }
   a.dl[href]:hover { transform: translateY(-3px); }
   a.dl.main[href]:hover { background: #3ad97e; }
-  a.dl:not(.main)[href]:hover { box-shadow: inset 0 0 0 1px var(--muted); }
   .dl[aria-disabled="true"] { cursor: default; }
   .dl[aria-disabled="true"] .top svg { opacity: .45; }
   .status { display: flex; align-items: center; gap: 10px; margin: 18px 0 0; font-size: 15.5px; color: var(--muted); }
@@ -256,14 +255,14 @@
         <p class="lead rise d3" lang="fr">Maintenez une touche, parlez, relâchez : le texte s'écrit là où vous tapiez, dans n'importe quelle application. <b>Krak, l'oreille de VizyonKreyol</b>, fonctionne uniquement sur votre ordinateur.</p>
 
         <div class="downloads rise d4">
-          <a class="dl" id="mac" href="#">
+          <a class="dl main" id="mac" href="#">
             <span class="for"><span lang="ht">Telechaje pou</span><span lang="fr">Télécharger pour</span></span>
             <span class="top">Mac
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg></span>
             <small lang="ht">macOS 15 oswa yon vèsyon ki pi resan, Intel oswa Apple Silicon</small>
             <small lang="fr">macOS 15 ou plus récent, Intel ou Apple Silicon</small>
           </a>
-          <a class="dl" id="windows" href="#">
+          <a class="dl main" id="windows" href="#">
             <span class="for"><span lang="ht">Telechaje pou</span><span lang="fr">Télécharger pour</span></span>
             <span class="top">Windows
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg></span>
@@ -396,7 +395,6 @@
   var ua = navigator.userAgent || "";
   var platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
   var isWindows = /win/i.test(platform) || /Windows/.test(ua);
-  document.getElementById(isWindows ? "windows" : "mac").classList.add("main");
   document.querySelectorAll("#mod, .mod").forEach(function (k) { k.textContent = isWindows ? "Alt" : "Option"; });
 
   var statusEl = document.getElementById("status");
