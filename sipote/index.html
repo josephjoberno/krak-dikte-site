@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ht">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sipòte Krak Dikte</title>
+<meta name="description" content="Krak Dikte gratis. Ou ka sipòte l yon fwa oswa chak mwa.">
+<meta name="theme-color" content="#1a1a2e">
+<meta property="og:title" content="Sipòte Krak Dikte">
+<meta property="og:description" content="Krak Dikte gratis. Ou ka sipòte l yon fwa oswa chak mwa.">
+<meta property="og:image" content="https://dikte.vizyonkreyol.com/icon.png">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Fraunces"; font-style: normal; font-weight: 300 700; font-display: swap; src: url(/fonts/fraunces.woff2) format("woff2"); }
+  @font-face { font-family: "Fraunces"; font-style: italic; font-weight: 300 600; font-display: swap; src: url(/fonts/fraunces-italic.woff2) format("woff2"); }
+  @font-face { font-family: "Atkinson"; font-style: normal; font-weight: 400 700; font-display: swap; src: url(/fonts/atkinson-next.woff2) format("woff2"); }
+  @font-face { font-family: "Atkinson Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/atkinson-mono.woff2) format("woff2"); }
+
+  :root {
+    --night: #1a1a2e;
+    --deep: #131325;
+    --panel: #2d2d44;
+    --line: #3d3d54;
+    --ink: #f3f4f8;
+    --text: #c8cad6;
+    --muted: #9ea3bb;
+    --green: #2ecc71;
+    --green-dark: #25a85c;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "Atkinson", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --mono: "Atkinson Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --ease: cubic-bezier(.2, .7, .2, 1);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--night);
+    color: var(--text);
+    font: 18px/1.6 var(--sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  body::before {
+    content: "";
+    position: fixed; inset: 0;
+    pointer-events: none; z-index: 0;
+    opacity: .06;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .wrap { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 10px; }
+  body:not(.fr) [lang="fr"], body.fr [lang="ht"] { display: none !important; }
+
+  /* Header */
+  header { display: flex; align-items: center; justify-content: space-between; padding: 26px 0; }
+  .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+  .brand img { width: 36px; height: 36px; border-radius: 9px; box-shadow: 0 0 0 1px var(--line); }
+  .brand span { font: 600 21px/1 var(--serif); letter-spacing: -.01em; }
+  .lang { display: inline-flex; padding: 4px; border-radius: 999px; background: var(--deep); box-shadow: inset 0 0 0 1px var(--line); }
+  .lang button {
+    font: 500 15px/1 var(--sans); color: var(--muted); background: transparent; border: 0;
+    padding: 9px 16px; border-radius: 999px; cursor: pointer; transition: color .2s, background .2s;
+  }
+  .lang button:hover { color: var(--ink); }
+  .lang button[aria-pressed="true"] { background: var(--panel); color: var(--ink); }
+
+  /* Hero */
+  .hero { display: grid; grid-template-columns: 1.02fr 1fr; gap: 64px; align-items: center; padding: 40px 0 96px; }
+  h1 {
+    font: 400 clamp(46px, 6.4vw, 86px)/1.02 var(--serif);
+    font-variation-settings: "opsz" 144, "SOFT" 50;
+    letter-spacing: -.025em; color: var(--ink); margin: 0 0 28px;
+  }
+  h1 em { font-style: italic; font-weight: 400; color: var(--green); }
+  .lead { font-size: 20px; line-height: 1.6; color: var(--text); max-width: 32em; margin: 0 0 40px; }
+  .lead b { color: var(--ink); font-weight: 600; }
+
+  .downloads { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 580px; }
+  .dl {
+    position: relative; display: flex; flex-direction: column; gap: 6px;
+    padding: 20px 22px 19px; border-radius: 18px; text-decoration: none;
+    background: var(--panel); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line);
+    transition: transform .35s var(--ease), box-shadow .35s var(--ease), background .35s var(--ease);
+  }
+  .dl .for { font: 600 15px/1.2 var(--sans); opacity: .8; }
+  .dl .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; font: 400 32px/1.05 var(--serif); font-variation-settings: "opsz" 72; letter-spacing: -.01em; margin-bottom: 4px; }
+  .dl .top svg { flex: none; width: 24px; height: 24px; }
+  .dl small { font-size: 14px; line-height: 1.4; color: var(--muted); }
+  .dl.main { background: var(--green); color: var(--night); box-shadow: 0 18px 40px -18px rgba(46, 204, 113, .55); }
+  .dl.main small { color: #14402a; }
+  a.dl[href]:hover { transform: translateY(-3px); }
+  a.dl.main[href]:hover { background: #3ad97e; }
+
+  /* Demo */
+  .stage { position: relative; padding: 40px 0 64px; }
+  .stage::before {
+    content: ""; position: absolute; inset: -12% -18% -6% -10%; z-index: -1;
+    background: radial-gradient(closest-side, rgba(46, 204, 113, .16), rgba(46, 204, 113, 0) 70%);
+    filter: blur(10px);
+  }
+  .window {
+    position: relative; border-radius: 18px; background: #f7f7f4; color: #23233a;
+    box-shadow: 0 50px 90px -40px rgba(0, 0, 0, .8), 0 0 0 1px rgba(255, 255, 255, .06);
+    overflow: hidden; transform: rotate(-1.2deg);
+  }
+  .bar { display: flex; align-items: center; gap: 8px; padding: 13px 16px; background: #ecece8; border-bottom: 1px solid #dddcd6; }
+  .bar i { width: 11px; height: 11px; border-radius: 50%; background: #c9c8c2; }
+  .bar b { margin-left: 10px; font: 600 13.5px/1 var(--sans); color: #77768a; letter-spacing: .01em; }
+  .page { min-height: 270px; padding: 30px 34px 40px; font: 400 23px/1.55 var(--serif); font-variation-settings: "opsz" 24; }
+  .page p { margin: 0 0 14px; }
+  .page .new { animation: land 1.1s var(--ease); border-radius: 4px; }
+  @keyframes land {
+    0% { background: rgba(46, 204, 113, .34); }
+    100% { background: rgba(46, 204, 113, 0); }
+  }
+  .caret { display: inline-block; width: 2px; height: 1.05em; margin-left: 2px; vertical-align: -.16em; background: var(--green-dark); animation: blink 1.05s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .pill {
+    position: absolute; left: 50%; bottom: 0; transform: translate(-50%, 14px) scale(.96);
+    display: inline-flex; align-items: center; gap: 12px; padding: 11px 20px;
+    border-radius: 999px; background: rgba(26, 26, 46, .96); color: #fff;
+    box-shadow: 0 16px 40px -10px rgba(0, 0, 0, .7), 0 0 0 1px rgba(255, 255, 255, .09);
+    font: 500 15px/1 var(--sans); white-space: nowrap;
+    opacity: 0; transition: opacity .3s var(--ease), transform .45s var(--ease);
+  }
+  .pill.on { opacity: 1; transform: translate(-50%, 0) scale(1); }
+  .levels { display: inline-flex; align-items: center; gap: 3px; height: 24px; }
+  .levels span { width: 3px; height: 4px; border-radius: 2px; background: #fff; transition: height 90ms linear; }
+  .dots { display: none; gap: 5px; }
+  .dots span { width: 5px; height: 5px; border-radius: 50%; background: #fff; animation: dot 1s infinite ease-in-out; }
+  .dots span:nth-child(2) { animation-delay: .15s; }
+  .dots span:nth-child(3) { animation-delay: .3s; }
+  @keyframes dot { 0%, 100% { opacity: .25; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-3px); } }
+  .pill.write .levels { display: none; }
+  .pill.write .dots { display: inline-flex; }
+
+  .keys { position: absolute; z-index: 3; right: 18px; top: -38px; display: flex; align-items: center; gap: 8px; color: var(--muted); font: 500 15px/1 var(--sans); transform: rotate(2deg); }
+  kbd {
+    display: inline-flex; align-items: center; justify-content: center; min-width: 46px; height: 46px; padding: 0 12px;
+    border-radius: 11px; background: linear-gradient(#34344e, #2a2a42); color: var(--ink);
+    font: 500 15px/1 var(--mono); box-shadow: 0 4px 0 #101022, inset 0 1px 0 rgba(255, 255, 255, .08), 0 0 0 1px var(--line);
+    transition: transform .12s, box-shadow .12s, color .12s;
+  }
+  .keys.down kbd { transform: translateY(3px); box-shadow: 0 1px 0 #101022, inset 0 1px 0 rgba(255, 255, 255, .06), 0 0 0 1px var(--green); color: var(--green); }
+
+  /* Sections */
+  section { padding: 104px 0; border-top: 1px solid var(--line); }
+  h2 {
+    font: 400 clamp(34px, 4.2vw, 54px)/1.08 var(--serif);
+    font-variation-settings: "opsz" 120, "SOFT" 50;
+    letter-spacing: -.02em; color: var(--ink); margin: 0 0 56px; max-width: 18em;
+  }
+  h2 em { font-style: italic; color: var(--green); }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; counter-reset: step; }
+  .step { position: relative; padding: 30px 28px 32px; border-radius: 22px; background: linear-gradient(180deg, var(--panel), rgba(45, 45, 68, .55)); box-shadow: inset 0 0 0 1px var(--line); }
+  .step .n { display: block; font: italic 400 64px/1 var(--serif); color: var(--green); margin-bottom: 22px; }
+  .step h3 { font: 700 21px/1.3 var(--sans); color: var(--ink); margin: 0 0 10px; }
+  .step p { margin: 0; color: var(--text); font-size: 17px; }
+  .step .viz { display: flex; align-items: center; gap: 8px; min-height: 56px; margin-bottom: 18px; }
+  .step .viz kbd { min-width: 52px; height: 48px; }
+  .mini { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; background: var(--night); box-shadow: 0 0 0 1px var(--line); font: 500 14px/1 var(--sans); color: #fff; }
+  .mini .levels span { animation: lvl 1.2s infinite ease-in-out; }
+  .mini .levels span:nth-child(2n) { animation-delay: -.3s; }
+  .mini .levels span:nth-child(3n) { animation-delay: -.6s; }
+  .mini .levels span:nth-child(5n) { animation-delay: -.9s; }
+  @keyframes lvl { 0%, 100% { height: 4px; } 50% { height: 20px; } }
+  .typed { font: 400 19px/1.35 var(--serif); color: var(--ink); }
+  .typed mark { background: rgba(46, 204, 113, .22); color: inherit; border-radius: 4px; padding: 0 2px; }
+
+  .privacy { display: grid; grid-template-columns: 1.1fr 1fr; gap: 72px; align-items: start; }
+  .privacy h2 { margin-bottom: 28px; }
+  .privacy .big { font-size: 21px; line-height: 1.6; max-width: 30em; margin: 0; }
+  .facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+  .facts li { padding: 24px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 44px 1fr; gap: 16px; }
+  .facts li:last-child { border-bottom: 1px solid var(--line); }
+  .facts svg { width: 28px; height: 28px; color: var(--green); margin-top: 3px; }
+  .facts b { display: block; color: var(--ink); font-size: 19px; margin-bottom: 4px; }
+  .facts span { color: var(--text); font-size: 17px; }
+
+  .install { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .os { padding: 34px 32px 30px; border-radius: 22px; background: var(--deep); box-shadow: inset 0 0 0 1px var(--line); }
+  .os h3 { font: 400 32px/1.1 var(--serif); font-variation-settings: "opsz" 72; color: var(--ink); margin: 0 0 6px; }
+  .os .req { color: var(--muted); font-size: 15.5px; margin: 0 0 26px; }
+  .os ol { list-style: none; counter-reset: i; margin: 0; padding: 0; }
+  .os li { counter-increment: i; position: relative; padding: 0 0 18px 46px; font-size: 17px; }
+  .os li::before {
+    content: counter(i); position: absolute; left: 0; top: -1px; width: 30px; height: 30px; border-radius: 50%;
+    display: grid; place-items: center; font: 700 14px/1 var(--sans); color: var(--green); box-shadow: inset 0 0 0 1.5px var(--green);
+  }
+  .os li:last-child { padding-bottom: 0; }
+  .os q { quotes: "\00AB\00A0" "\00A0\00BB"; color: var(--ink); }
+
+  footer { border-top: 1px solid var(--line); padding: 40px 0 56px; display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; color: var(--muted); font-size: 15.5px; }
+  footer a { color: var(--ink); text-decoration-color: var(--green); text-underline-offset: 4px; }
+
+  /* Entrance */
+  .rise { opacity: 0; transform: translateY(22px); animation: rise .9s var(--ease) forwards; }
+  .d1 { animation-delay: .05s; } .d2 { animation-delay: .16s; } .d3 { animation-delay: .27s; } .d4 { animation-delay: .38s; } .d5 { animation-delay: .5s; }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 980px) {
+    .hero { grid-template-columns: 1fr; gap: 56px; padding-bottom: 72px; }
+    .stage { max-width: 560px; }
+    .privacy { grid-template-columns: 1fr; gap: 40px; }
+  }
+  @media (max-width: 760px) {
+    .steps, .install { grid-template-columns: 1fr; }
+    section { padding: 76px 0; }
+    h2 { margin-bottom: 36px; }
+  }
+  @media (max-width: 520px) {
+    .wrap { padding: 0 20px; }
+    .downloads { grid-template-columns: 1fr; }
+    .lead { font-size: 18.5px; }
+    .page { font-size: 20px; padding: 24px 22px 34px; min-height: 260px; }
+    .keys { right: 4px; top: -22px; }
+    kbd { min-width: 40px; height: 40px; }
+    .lang button { padding: 8px 12px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .rise, .reveal { opacity: 1; transform: none; }
+  }
+  .give { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; padding: 48px 0 104px; }
+  .give .stage { padding: 24px 0 40px; }
+  .give .page { min-height: 220px; }
+  @media (max-width: 980px) { .give { grid-template-columns: 1fr; } .give .stage { max-width: 520px; } }
+  .give .lead { max-width: 34em; }
+  .give .downloads { max-width: 640px; }
+  .give .dl .top { font-size: 30px; }
+  .note { margin: 22px 0 0; color: var(--muted); font-size: 15.5px; max-width: 36em; }
+  .back { margin-top: 18px; }
+  .note q { quotes: "\00AB\00A0" "\00A0\00BB"; }
+  .give .page .late { animation-delay: .9s; animation-fill-mode: both; }
+  .back a { color: var(--ink); text-decoration-color: var(--green); text-underline-offset: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="rise d1">
+    <a class="brand" href="/"><img src="/icon.png" alt=""><span>Krak Dikte</span></a>
+    <div class="lang" role="group" aria-label="Lang / Langue">
+      <button type="button" data-lang="ht" aria-pressed="true">Kreyòl</button>
+      <button type="button" data-lang="fr" aria-pressed="false">Français</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="give">
+      <div>
+      <h1 class="rise d2" lang="ht">Ede Krak Dikte <em>grandi</em>.</h1>
+      <h1 class="rise d2" lang="fr">Aidez Krak Dikte à <em>grandir</em>.</h1>
+      <p class="lead rise d3" lang="ht">Krak Dikte gratis pou tout moun. Sa w bay la ede nou kontinye amelyore Krak, epi kenbe aplikasyon an gratis pou moun ki pa ka&nbsp;peye.</p>
+      <p class="lead rise d3" lang="fr">Krak Dikte est gratuit pour tout le monde. Votre soutien nous aide à continuer d'améliorer Krak, et à garder l'application gratuite pour ceux qui ne peuvent pas&nbsp;payer.</p>
+
+      <div class="downloads rise d4">
+        <a class="dl main" id="haiti" href="https://sipotem.app/krakdikte">
+          <span class="for">MonCash, NatCash</span>
+          <span class="top"><span lang="ht">An Ayiti</span><span lang="fr">En Haïti</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+          <small lang="ht">Sou SipòteM, an goud.</small>
+          <small lang="fr">Sur SipòteM, en gourdes.</small>
+        </a>
+        <a class="dl main" id="kofi" href="https://ko-fi.com/sipotekrak">
+          <span class="for"><span lang="ht">Kat, PayPal</span><span lang="fr">Carte, PayPal</span></span>
+          <span class="top"><span lang="ht">Toupatou</span><span lang="fr">Partout</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+          <small lang="ht">Sou Ko-fi, yon fwa oswa chak mwa.</small>
+          <small lang="fr">Sur Ko-fi, une fois ou chaque mois.</small>
+        </a>
+      </div>
+      <p class="note rise d5" lang="ht">Pou sipòte chak mwa, chwazi <q>Monthly</q> sou paj Ko-fi&nbsp;a.</p>
+      <p class="note rise d5" lang="fr">Pour un soutien mensuel, choisissez <q>Monthly</q> sur la page&nbsp;Ko-fi.</p>
+      <p class="note back rise d5"><a href="/" lang="ht">Telechaje Krak Dikte</a><a href="/" lang="fr">Télécharger Krak Dikte</a></p>
+      </div>
+
+      <div class="stage rise d4" aria-hidden="true">
+        <div class="window">
+          <div class="bar"><i></i><i></i><i></i><b>Nòt</b></div>
+          <div class="page"><p><span class="new">Mèsi anpil pou sipò w.</span></p><p><span class="new late">Ansanm, n ap fè kreyòl la pale ak òdinatè yo.</span><span class="caret"></span></p></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <span><span lang="ht">Yon zouti</span><span lang="fr">Un outil</span> <a href="https://vizyonkreyol.com">VizyonKreyol</a>.</span>
+    <span lang="ht">Krak konprann kreyòl ayisyen.</span><span lang="fr">Krak comprend le créole haïtien.</span>
+  </footer>
+</div>
+
+<script>
+  function setLang(lang) {
+    document.body.classList.toggle("fr", lang === "fr");
+    document.documentElement.lang = lang;
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+    });
+    try { localStorage.setItem("lang", lang); } catch (e) {}
+  }
+  document.querySelectorAll(".lang button").forEach(function (b) {
+    b.addEventListener("click", function () { setLang(b.dataset.lang); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem("lang"); } catch (e) {}
+  if (saved === "fr" || (!saved && navigator.language && navigator.language.indexOf("fr") === 0)) setLang("fr");
+</script>
+</body>
+</html>
