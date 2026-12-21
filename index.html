@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ht">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krak Dikte, dikte an kreyòl sou òdinatè w</title>
+<meta name="description" content="Krak Dikte: kenbe yon touch, pale kreyòl, epi tèks la ekri kote w ap tape. Pou Mac ak Windows. Tout rete sou òdinatè w.">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+  :root {
+    --primary: #1a1a2e;
+    --text: #20203a;
+    --muted: #5f6378;
+    --line: #e3e4ea;
+    --bg: #f6f6f8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    color: var(--text);
+    background: #fff;
+  }
+  header, main, footer { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header { display: flex; justify-content: space-between; align-items: center; padding-top: 20px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; color: var(--text); text-decoration: none; }
+  .brand img { width: 32px; height: 32px; }
+  .lang button {
+    font: inherit; font-size: 14px; border: 1px solid var(--line); background: #fff; color: var(--text);
+    padding: 4px 10px; border-radius: 6px; cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .hero { text-align: center; padding: 56px 0 40px; }
+  .hero img { width: 112px; height: 112px; }
+  h1 { font-size: 44px; line-height: 1.15; margin: 20px 0 12px; letter-spacing: -0.5px; }
+  .lead { font-size: 20px; color: var(--muted); max-width: 620px; margin: 0 auto; }
+  .downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 36px 0 12px; }
+  .download {
+    display: block; text-decoration: none; color: #fff; background: var(--primary);
+    border-radius: 12px; padding: 20px 22px; text-align: left;
+  }
+  .download:hover { background: #2d2d44; }
+  .download:focus-visible { outline: 3px solid #9ea3bb; outline-offset: 2px; }
+  .download strong { display: block; font-size: 20px; }
+  .download span { display: block; color: #c8cad6; font-size: 15px; margin-top: 4px; }
+  .version { color: var(--muted); font-size: 14px; text-align: center; }
+  section { padding: 36px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 26px; margin: 0 0 16px; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .step { background: var(--bg); border-radius: 12px; padding: 18px 20px; }
+  .step b { display: block; margin-bottom: 4px; }
+  kbd {
+    font: 600 15px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; padding: 3px 7px; background: #fff;
+  }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 6px 0; }
+  p { margin: 0 0 12px; }
+  footer { padding-top: 24px; padding-bottom: 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  footer a { color: var(--text); }
+  [lang="fr"] { display: none; }
+  body.fr [lang="ht"] { display: none; }
+  body.fr [lang="fr"] { display: revert; }
+  @media (max-width: 560px) { h1 { font-size: 34px; } .lead { font-size: 18px; } }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><img src="favicon.png" alt=""> Krak Dikte</a>
+  <div class="lang" role="group" aria-label="Lang">
+    <button type="button" data-lang="ht" aria-pressed="true">Kreyòl</button>
+    <button type="button" data-lang="fr" aria-pressed="false">Français</button>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <img src="icon.png" alt="">
+    <h1 lang="ht">Pale kreyòl, li ekri pou ou.</h1>
+    <h1 lang="fr">Parlez créole, il écrit pour vous.</h1>
+    <p class="lead" lang="ht">Kenbe yon touch, pale, lage l: tèks la parèt kote w t ap tape, nan nenpòt aplikasyon. Krak, rekonesans vwa VizyonKreyol, travay sou òdinatè w sèlman.</p>
+    <p class="lead" lang="fr">Maintenez une touche, parlez, relâchez : le texte s'écrit là où vous tapiez, dans n'importe quelle application. Krak, la reconnaissance vocale de VizyonKreyol, fonctionne uniquement sur votre ordinateur.</p>
+
+    <div class="downloads">
+      <a class="download" id="mac" href="#">
+        <strong lang="ht">Telechaje pou Mac</strong>
+        <strong lang="fr">Télécharger pour Mac</strong>
+        <span lang="ht">macOS 15 oswa pi nouvo, Intel oswa Apple Silicon</span>
+        <span lang="fr">macOS 15 ou plus récent, Intel ou Apple Silicon</span>
+      </a>
+      <a class="download" id="windows" href="#">
+        <strong lang="ht">Telechaje pou Windows</strong>
+        <strong lang="fr">Télécharger pour Windows</strong>
+        <span lang="ht">Windows 10 oswa 11, 64 bit</span>
+        <span lang="fr">Windows 10 ou 11, 64 bits</span>
+      </a>
+    </div>
+    <p class="version"><span lang="ht">Vèsyon</span><span lang="fr">Version</span> <span id="version"></span></p>
+  </div>
+
+  <section>
+    <h2 lang="ht">Kijan pou w sèvi avè l</h2>
+    <h2 lang="fr">Comment l'utiliser</h2>
+    <div class="steps">
+      <div class="step">
+        <b lang="ht">1. Kenbe touch la</b><b lang="fr">1. Maintenez la touche</b>
+        <span lang="ht"><kbd>Option</kbd> + <kbd>F</kbd> sou Mac, <kbd>Alt</kbd> + <kbd>F</kbd> sou Windows.</span>
+        <span lang="fr"><kbd>Option</kbd> + <kbd>F</kbd> sur Mac, <kbd>Alt</kbd> + <kbd>F</kbd> sur Windows.</span>
+      </div>
+      <div class="step">
+        <b lang="ht">2. Pale kreyòl</b><b lang="fr">2. Parlez créole</b>
+        <span lang="ht">Yon ti fenèt anba ekran an montre Krak ap tande w.</span>
+        <span lang="fr">Une petite fenêtre en bas de l'écran montre que Krak vous écoute.</span>
+      </div>
+      <div class="step">
+        <b lang="ht">3. Lage touch la</b><b lang="fr">3. Relâchez</b>
+        <span lang="ht">Tèks la ekri kote kurseur la ye. Peze vit yon sèl fwa pou w pale san w pa kenbe touch la.</span>
+        <span lang="fr">Le texte s'écrit là où se trouve le curseur. Un appui bref permet de dicter sans garder la touche enfoncée.</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 lang="ht">Vwa w rete lakay ou</h2>
+    <h2 lang="fr">Votre voix reste chez vous</h2>
+    <p lang="ht">Krak Dikte pa voye son ou ni tèks ou sou entènèt. Tout bagay fèt sou òdinatè w, menm san koneksyon.</p>
+    <p lang="fr">Krak Dikte n'envoie ni votre voix ni votre texte sur Internet. Tout se fait sur votre ordinateur, même sans connexion.</p>
+  </section>
+
+  <section>
+    <h2 lang="ht">Enstalasyon</h2>
+    <h2 lang="fr">Installation</h2>
+    <ul lang="ht">
+      <li>Mac: louvri fichye a, glise Krak Dikte nan Applications, epi louvri l. Bay li otorizasyon Aksesibilite (pou l ka kole tèks la) ak mikwo a lè Mac la mande.</li>
+      <li>Windows: lanse enstalatè a. Si Windows di « Windows a pwoteje òdinatè w », klike « Plis enfòmasyon », epi « Kouri kanmenm ».</li>
+      <li>Sou Windows, Alt + F louvri meni Fichye nan anpil lojisyèl. Ou ka chwazi yon lòt touch nan Reglaj Krak Dikte.</li>
+    </ul>
+    <ul lang="fr">
+      <li>Mac : ouvrez le fichier, glissez Krak Dikte dans Applications, puis ouvrez-le. Accordez l'autorisation Accessibilité (pour coller le texte) et le micro quand le Mac le demande.</li>
+      <li>Windows : lancez l'installateur. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires », puis « Exécuter quand même ».</li>
+      <li>Sur Windows, Alt + F ouvre le menu Fichier dans beaucoup de logiciels. Vous pouvez choisir une autre touche dans les réglages de Krak Dikte.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <span lang="ht">Yon zouti</span><span lang="fr">Un outil</span> <a href="https://vizyonkreyol.com">VizyonKreyol</a>.
+  <span lang="ht">Krak konprann kreyòl ayisyen.</span><span lang="fr">Krak comprend le créole haïtien.</span>
+</footer>
+
+<script>
+  // One place to change for a new version.
+  const VERSION = "0.1.0";
+  const BASE = "https://packs.vizyonkreyol.com/app/krak-dikte-" + VERSION + "/";
+  document.getElementById("version").textContent = VERSION;
+  document.getElementById("mac").href = BASE + "Krak-Dikte-" + VERSION + "-macos.dmg";
+  document.getElementById("windows").href = BASE + "Krak-Dikte-" + VERSION + "-windows-setup.exe";
+
+  function setLang(lang) {
+    document.body.classList.toggle("fr", lang === "fr");
+    document.documentElement.lang = lang;
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+    });
+    try { localStorage.setItem("lang", lang); } catch (e) {}
+  }
+  document.querySelectorAll(".lang button").forEach(function (b) {
+    b.addEventListener("click", function () { setLang(b.dataset.lang); });
+  });
+  let saved = null;
+  try { saved = localStorage.getItem("lang"); } catch (e) {}
+  if (saved === "fr" || (!saved && navigator.language && navigator.language.startsWith("fr"))) setLang("fr");
+</script>
+</body>
+</html>
