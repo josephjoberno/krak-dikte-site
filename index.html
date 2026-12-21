@@ -149,12 +149,23 @@
 </footer>
 
 <script>
-  // One place to change for a new version.
-  const VERSION = "0.1.0";
+  // One place to change for a new version. Empty: the downloads are announced, not yet open.
+  const VERSION = "";
   const BASE = "https://packs.vizyonkreyol.com/app/krak-dikte-" + VERSION + "/";
-  document.getElementById("version").textContent = VERSION;
-  document.getElementById("mac").href = BASE + "Krak-Dikte-" + VERSION + "-macos.dmg";
-  document.getElementById("windows").href = BASE + "Krak-Dikte-" + VERSION + "-windows-setup.exe";
+  if (VERSION) {
+    document.getElementById("version").textContent = VERSION;
+    document.getElementById("mac").href = BASE + "Krak-Dikte-" + VERSION + "-macos.dmg";
+    document.getElementById("windows").href = BASE + "Krak-Dikte-" + VERSION + "-windows-setup.exe";
+  } else {
+    document.querySelector(".version").innerHTML =
+      '<span lang="ht">Byento disponib.</span><span lang="fr">Bientôt disponible.</span>';
+    document.querySelectorAll(".download").forEach(function (a) {
+      a.removeAttribute("href");
+      a.setAttribute("aria-disabled", "true");
+      a.style.opacity = "0.55";
+      a.style.cursor = "default";
+    });
+  }
 
   function setLang(lang) {
     document.body.classList.toggle("fr", lang === "fr");
