@@ -222,6 +222,12 @@
   .reveal { opacity: 0; transform: translateY(26px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
   .reveal.in { opacity: 1; transform: none; }
 
+  .linux { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 16px; color: var(--muted); }
+  .linux[hidden] { display: none; }
+  .linux b { color: var(--ink); }
+  .linux span { display: contents; }
+  .linux a { color: var(--ink); text-decoration-color: var(--green); text-underline-offset: 4px; }
+
   @media (max-width: 980px) {
     .hero { grid-template-columns: 1fr; gap: 56px; padding-bottom: 72px; }
     .stage { max-width: 560px; }
@@ -282,6 +288,10 @@
             <small lang="fr">Windows 10 ou 11, 64 bits</small>
           </a>
         </div>
+        <p class="linux rise d5" id="linux" hidden>
+          <b>Linux</b>
+          <span id="linux-files"></span>
+        </p>
         <p class="status rise d5" id="status"></p>
       </div>
 
@@ -307,8 +317,8 @@
           <span class="n">1</span>
           <div class="viz" aria-hidden="true"><kbd class="mod">Option</kbd><span>+</span><kbd>F</kbd></div>
           <h3 lang="ht">Kenbe touch la</h3><h3 lang="fr">Maintenez la touche</h3>
-          <p lang="ht">Option + F sou Mac, Alt + F sou Windows. Ou ka chwazi yon lòt touch nan reglaj yo.</p>
-          <p lang="fr">Option + F sur Mac, Alt + F sur Windows. Vous pouvez choisir une autre touche dans les réglages.</p>
+          <p lang="ht">Option + F sou Mac, Alt + F sou Windows ak Linux. Ou ka chwazi yon lòt touch nan reglaj yo.</p>
+          <p lang="fr">Option + F sur Mac, Alt + F sur Windows et Linux. Vous pouvez choisir une autre touche dans les réglages.</p>
         </div>
         <div class="step">
           <span class="n">2</span>
@@ -405,19 +415,21 @@
   <footer>
     <span><span lang="ht">Yon zouti</span><span lang="fr">Un outil</span> <a href="https://vizyonkreyol.com">VizyonKreyol</a>.</span>
     <span lang="ht">Krak konprann kreyòl ayisyen.</span><span lang="fr">Krak comprend le créole haïtien.</span>
+    <span><a href="/konfidansyalite/"><span lang="ht">Konfidansyalite</span><span lang="fr">Confidentialité</span></a></span>
   </footer>
 </div>
 
 <script>
   // The version offered on each system: change it here for a new version. The files live on
   // packs.vizyonkreyol.com/app/krak-dikte-<version>/. Empty: that button stays closed.
-  var VERSIONS = { mac: "0.1.3", windows: "0.1.2" };
+  var VERSIONS = { mac: "0.2.0", windows: "0.1.2", linux: "0.2.0" };
   var FILES = { mac: "-macos.dmg", windows: "-windows-setup.exe" };
+  var LINUX = [["Ubuntu, Debian (deb)", ".deb"], ["Fedora (rpm)", ".rpm"], ["Arch (pkg)", ".pkg.tar.zst"], ["AppImage", ".AppImage"], ["tar.gz", ".tar.gz"]];
 
   var ua = navigator.userAgent || "";
   var platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
   var isWindows = /win/i.test(platform) || /Windows/.test(ua);
-  document.querySelectorAll("#mod, .mod").forEach(function (k) { k.textContent = isWindows ? "Alt" : "Option"; });
+  document.querySelectorAll("#mod, .mod").forEach(function (k) { k.textContent = isWindows || /linux/i.test(platform) ? "Alt" : "Option"; });
 
   var open = [];
   ["mac", "windows"].forEach(function (os) {
@@ -430,6 +442,17 @@
       a.setAttribute("aria-disabled", "true");
     }
   });
+  if (VERSIONS.linux) {
+    var base = "https://packs.vizyonkreyol.com/app/krak-dikte-" + VERSIONS.linux + "/Krak-Dikte-" + VERSIONS.linux + "-linux-x86_64";
+    LINUX.forEach(function (f) {
+      var a = document.createElement("a");
+      a.href = base + f[1];
+      a.textContent = f[0];
+      document.getElementById("linux-files").appendChild(a);
+    });
+    document.getElementById("linux").hidden = false;
+    open.push("Linux " + VERSIONS.linux);
+  }
   var statusEl = document.getElementById("status");
   statusEl.innerHTML = open.length
     ? '<span lang="ht">Vèsyon:</span><span lang="fr">Version :</span> ' + open.join(", ")
