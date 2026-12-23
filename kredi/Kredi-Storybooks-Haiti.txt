@@ -1,0 +1,155 @@
+Storybooks Haiti, https://global-asp.github.io/storybooks-haiti/
+
+The Haitian Creole text of these 25 stories helped build Krak's language models.
+Changes: text only; split into sentences, punctuation, separated pronouns and spelling corrections.
+The authors, translators and illustrators do not endorse Krak or VizyonKreyol.
+
+Yon gason ki wo anpil
+  Author: Cornelius Gulere. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Catherine Groenewald.
+  Source: A very tall man from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0001/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Yon kabrit, yon chen ak yon bèf
+  Author: Fabian Wakholi. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Marleen Visser, Ingrid Schechter.
+  Source: Goat, Dog and Cow from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0004/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Anansi ak Lasajès
+  Author: Ghanaian folktale. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Wiehan de Jager.
+  Source: Anansi and Wisdom from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0006/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Kisa wap fè
+  Author: Nina Orange. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Wiehan de Jager.
+  Source: What are you doing? from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0008/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Desizyon
+  Author: Ursula Nafula. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Vusi Malindi.
+  Source: Decision from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0027/
+  Creative Commons Attribution 4.0 International License, https://creativecommons.org/licenses/by/4.0/
+
+Simbegwire
+  Author: Rukia Nantale. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Benjamin Mitchley.
+  Source: Simbegwire from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0052/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Nozibèl ak twa cheve li yo
+  Author: Tessa Welch. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Wiehan de Jager.
+  Source: Nozibele and the three hairs from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0066/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Vanjans gid siwo myèl la
+  Author: Zulu folktale. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Wiehan de Jager.
+  Source: The Honeyguide's revenge from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0072/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Mwen renmen li!
+  Author: Letta Machoga. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Wiehan de Jager.
+  Source: I like to read from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0087/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Khalai ap pale ak plant
+  Author: Ursula Nafula. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Jesse Pietersen.
+  Source: Khalai talks to plants from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0089/
+  Creative Commons Attribution 4.0 International License, https://creativecommons.org/licenses/by/4.0/
+
+Zama se yon pakèt moun
+  Author: Michael Oguttu. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Vusi Malindi.
+  Source: Zama is great! from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0095/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Yon ti grenn: Istwa Wangari Maathai
+  Author: Nicola Rijsdijk. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Maya Marshak.
+  Source: A Tiny Seed: The Story of Wangari Maathai from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0110/
+  Creative Commons Attribution 4.0 International License, https://creativecommons.org/licenses/by/4.0/
+
+Poukisa Ipopotam pa gen plim sou kò yo
+  Author: Basilio Gimo, David Ker. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Carol Liddiment.
+  Source: Why hippos have no hair from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0111/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Poul ak Eg
+  Author: Ann Nduku. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Wiehan de Jager.
+  Source: Hen and Eagle from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0158/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Timoun bourik la
+  Author: Lindiwe Matshikiza. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Meghan Judge.
+  Source: Donkey Child from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0201/
+  Creative Commons Attribution 4.0 International License, https://creativecommons.org/licenses/by/4.0/
+
+Vakans kay grann nou
+  Author: Violet Otieno. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Catherine Groenewald.
+  Source: Holidays with grandmother from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0243/
+  Creative Commons Attribution 4.0 International License, https://creativecommons.org/licenses/by/4.0/
+
+Magozwe
+  Author: Lesley Koyi. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Wiehan de Jager.
+  Source: Magozwe from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0262/
+  Creative Commons Attribution 4.0 International License, https://creativecommons.org/licenses/by/4.0/
+
+Kisa sè Vuzi pral di
+  Author: Nina Orange. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Wiehan de Jager.
+  Source: What Vusi's sister said from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0291/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Tom machann fig lan
+  Author: Humphreys Odunga. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Zablon Alex Nguku.
+  Source: Tom the banana seller from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0296/
+  Creative Commons Attribution 4.0 International License, https://creativecommons.org/licenses/by/4.0/
+
+Dife
+  Author: Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Rob Owen.
+  Source: Fire from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0302/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Chante Sakima
+  Author: Ursula Nafula. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Peris Wachuka.
+  Source: Sakima's song from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0315/
+  Creative Commons Attribution 4.0 International License, https://creativecommons.org/licenses/by/4.0/
+
+Jou mwen kite lakay mwen pou’m ale lavil
+  Author: Lesley Koyi, Ursula Nafula. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Brian Wambi.
+  Source: The day I left home for the city from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0324/
+  Creative Commons Attribution 4.0 International License, https://creativecommons.org/licenses/by/4.0/
+
+Konte bèt yo
+  Author: Zanele Buthelezi, Thembani Dladla, Clare Verbeek. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Rob Owen.
+  Source: Counting animals from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0327/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Timoun lasi
+  Author: Southern African Folktale. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Wiehan de Jager.
+  Source: Children of wax from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0337/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/
+
+Pinisyon
+  Author: Adelheid Marie Bwire. Translator: ACE Haiti-University of Notre Dame USA. Illustrator: Melany Pietersen.
+  Source: Punishment from African Storybook
+  https://global-asp.github.io/storybooks-haiti/stories/ht/0342/
+  Creative Commons Attribution 3.0 International License, https://creativecommons.org/licenses/by/3.0/

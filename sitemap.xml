@@ -72,4 +72,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://dikte.vizyonkreyol.com/en/konfidansyalite/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dikte.vizyonkreyol.com/konfidansyalite/"/>
   </url>
+  <url>
+    <loc>https://dikte.vizyonkreyol.com/kredi/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://dikte.vizyonkreyol.com/kredi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dikte.vizyonkreyol.com/fr/kredi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dikte.vizyonkreyol.com/en/kredi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dikte.vizyonkreyol.com/kredi/"/>
+  </url>
+  <url>
+    <loc>https://dikte.vizyonkreyol.com/fr/kredi/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://dikte.vizyonkreyol.com/kredi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dikte.vizyonkreyol.com/fr/kredi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dikte.vizyonkreyol.com/en/kredi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dikte.vizyonkreyol.com/kredi/"/>
+  </url>
+  <url>
+    <loc>https://dikte.vizyonkreyol.com/en/kredi/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://dikte.vizyonkreyol.com/kredi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dikte.vizyonkreyol.com/fr/kredi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dikte.vizyonkreyol.com/en/kredi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dikte.vizyonkreyol.com/kredi/"/>
+  </url>
 </urlset>

@@ -9,7 +9,7 @@ Krak Dikte is made by the VizyonKreyol team, which also makes the VizyonKreyol a
 - What it does: turns spoken Haitian Creole into written text, in any app on the computer.
 - Language recognised: Haitian Creole. The website exists in Haitian Creole, French and English.
 - Price: free, no account, no ads. Donations are welcome.
-- Technology: Krak, a speech recognition model that VizyonKreyol trained for Haitian Creole. It runs on the user's computer, not on a server.
+- Technology: Krak, a speech recognition model that VizyonKreyol trained for Haitian Creole, adapted from NVIDIA's French FastConformer (CC BY 4.0). It runs on the user's computer, not on a server.
 - Internet: needed to download the app; dictation then works without a connection.
 - Privacy: the voice and the text never leave the computer. The app checks for new versions; usage figures are sent only if the user agrees.
 - Platforms: macOS 15 or later (Intel and Apple Silicon), Windows 10 and 11 (64-bit), Linux x86_64 (deb, rpm, Arch package, AppImage, tar.gz).
@@ -23,6 +23,7 @@ Krak Dikte is made by the VizyonKreyol team, which also makes the VizyonKreyol a
 - [Krak Dikte in Haitian Creole](https://dikte.vizyonkreyol.com/): the main page in Kreyòl.
 - [Krak Dikte in French](https://dikte.vizyonkreyol.com/fr/): the main page in French.
 - [Privacy](https://dikte.vizyonkreyol.com/en/konfidansyalite/): exactly what the app sends and what it never sends.
+- [Credits and licences](https://dikte.vizyonkreyol.com/en/kredi/): the models, data and software behind Krak.
 - [Support the project](https://dikte.vizyonkreyol.com/en/sipote/): donations by MonCash, NatCash, card or PayPal.
 
 ## Optional
