@@ -1,0 +1,30 @@
+# Krak Dikte
+
+> Krak Dikte is a free voice dictation (speech-to-text) app for Haitian Creole (Kreyòl ayisyen). It runs on Mac, Windows and Linux. The user holds a key, speaks, and the text appears where they were typing, in any app. Speech recognition runs on the computer itself, without internet.
+
+Krak Dikte is made by the VizyonKreyol team, which also makes the VizyonKreyol assistant for blind and low-vision people in Haiti. The product name is written in two words: Krak Dikte. "Krak" is the speech recognition model; "Dikte" means "dictate" in Haitian Creole.
+
+## Key facts
+
+- What it does: turns spoken Haitian Creole into written text, in any app on the computer.
+- Language recognised: Haitian Creole. The website exists in Haitian Creole, French and English.
+- Price: free, no account, no ads. Donations are welcome.
+- Technology: Krak, a speech recognition model that VizyonKreyol trained for Haitian Creole. It runs on the user's computer, not on a server.
+- Internet: needed to download the app; dictation then works without a connection.
+- Privacy: the voice and the text never leave the computer. The app checks for new versions; usage figures are sent only if the user agrees.
+- Platforms: macOS 15 or later (Intel and Apple Silicon), Windows 10 and 11 (64-bit), Linux x86_64 (deb, rpm, Arch package, AppImage, tar.gz).
+- Current versions: Mac 0.2.0, Windows 0.1.2, Linux 0.2.0.
+- Default key: Option + F on Mac, Alt + F on Windows and Linux. It can be changed in the settings.
+- Contact: contact@vizyonkreyol.com
+
+## Pages
+
+- [Krak Dikte in English](https://dikte.vizyonkreyol.com/en/): what it does, downloads, installation, questions.
+- [Krak Dikte in Haitian Creole](https://dikte.vizyonkreyol.com/): the main page in Kreyòl.
+- [Krak Dikte in French](https://dikte.vizyonkreyol.com/fr/): the main page in French.
+- [Privacy](https://dikte.vizyonkreyol.com/en/konfidansyalite/): exactly what the app sends and what it never sends.
+- [Support the project](https://dikte.vizyonkreyol.com/en/sipote/): donations by MonCash, NatCash, card or PayPal.
+
+## Optional
+
+- [VizyonKreyol](https://vizyonkreyol.com/en/): the free assistant for blind and low-vision people in Haiti, by the same team.
